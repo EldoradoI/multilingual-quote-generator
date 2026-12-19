@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Генератор цитат</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="language">
+      <label id="language-label" for="language">Мова</label>
+      <select id="language">
+        <option value="uk">Українська</option>
+        <option value="en">English</option>
+        <option value="pl">Polski</option>
+      </select>
+    </div>
+    <p id="eyebrow" class="eyebrow">Щоденне натхнення</p>
+    <h1 id="title">Генератор цитат</h1>
+    <blockquote id="quote" aria-live="polite"></blockquote>
+    <div class="actions">
+      <button id="next" type="button">Нова цитата</button>
+      <button id="copy" type="button">Копіювати</button>
+    </div>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
+
